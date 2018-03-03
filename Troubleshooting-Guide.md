@@ -1,6 +1,6 @@
 If you are having problems with the plugin follow the steps before opening an issue or contacting me:
 
-**1. Restart the settings:**
+**1. Restart the settings**
 
 First thing, double check the pins that you configured on the settings page, double check if the pins should be active low or high, and double check if the pin numbers match the settings. By default the plugin uses BCM pin numbers. If everything looks right remove all octoprint-enclosure settings, save it, restart the server, and see if it start working, next step is to check the octoprint log, look for exceptions or any other issue.
 
@@ -74,7 +74,7 @@ Save the script as input_btn_test.py and execute it with `sudo python input_btn_
 
 For temperature sensors and neopixel follow guides on adafruit or other tutorials. Get them working outside the enclosure plugin **BEFORE** asking for help.
 
-**3. Few documented problems with fixes:**
+**3. Few documented problems with fixes**
 
 * Problems with neopixel after upgrade:
 https://github.com/vitormhenrique/OctoPrint-Enclosure/issues/98
