@@ -1,5 +1,3 @@
-**API Control**
-
 Everything that can be controlled by UI buttons on the enclosure tab can be controlled by a simple html API.
 
 You need to enable API under octoprint settings, it should be under features for the main octoprint settings.
