@@ -12,9 +12,9 @@ You need configure the output from the enclosure setting to be able to use it fr
 
 <pre><code>http://**{URL}**/plugin/enclosure/setIO?status=**{STATUS}**&index_id=**{OUTPUT_ID}**&apikey=**{APIKEY}**</code></pre>
 
-_OUTPUT_ID_ is the automatic generated number id from octoprint-enclosure setting
+OUTPUT_ID is the automatic generated number id from octoprint-enclosure setting
 
-**STATUS** is can be true to turn it on and false to turn the output off
+STATUS is can be true to turn it on and false to turn the output off
 
 You can request all current gpio status with
 
@@ -24,7 +24,7 @@ You can request all current gpio status with
 
 <pre><code>http://**{URL}**/plugin/enclosure/setEnclosureTempHum?set_temperature=**{SET_TEMP}**&index_id=**{OUTPUT_ID}**&apikey=**{APIKEY}**</code></pre>
 
-**SET_TEMP** is the set temperature for that temperature control item
+SET_TEMP is the set temperature for that temperature control item
 
 * GCODE
 
@@ -34,13 +34,13 @@ You can request all current gpio status with
 
 <pre><code>http://**{URL}**/plugin/enclosure/setPWM?new_duty_cycle=**{PWM_VALUE}**&index_id=**{OUTPUT_ID}**&apikey=**{APIKEY}**</code></pre>
 
-**PWM_VALUE** should be between 0 and 100
+PWM_VALUE should be between 0 and 100
 
 * Neopixel
 
 <pre><code>http://**{URL}**/plugin/enclosure/setNeopixel?red=**{RED_VALUE}**&green=**{GREEN_VALUE}**&blue=**{BLUE_VALUE}**&index_id=**{OUTPUT_ID}**&apikey=**{APIKEY}**</code></pre>
 
-**RED_VALUE**, **GREEN_VALUE **and **BLUE_VALUE **should be a value between 0 and 255
+RED_VALUE, GREEN_VALUE and BLUE_VALUE should be a value between 0 and 255
 
 
 
