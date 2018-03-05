@@ -12,7 +12,7 @@ You need configure the output from the enclosure setting to be able to use it fr
 
 <pre><code>http://**{URL}**/plugin/enclosure/setIO?status=**{STATUS}**&index_id=**{OUTPUT_ID}**&apikey=**{APIKEY}**</code></pre>
 
-**OUTPUT_ID **is the automatic generated number id from octoprint-enclosure setting
+_OUTPUT_ID_ is the automatic generated number id from octoprint-enclosure setting
 
 **STATUS** is can be true to turn it on and false to turn the output off
 
