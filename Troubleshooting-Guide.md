@@ -82,6 +82,9 @@ https://github.com/vitormhenrique/OctoPrint-Enclosure/issues/98
 * My environment can not run python scripts with sudo:
 https://github.com/vitormhenrique/OctoPrint-Enclosure/issues/76
 
+* DHT Sensor works outside of the plugin but does not show any value on the plugin:
+Disable "use sudo" under the advanced section of the plugin
+
 * Filament sensor does not work:
 If you have a different firmware from marlin, and octoprint can not control your printer, like move the head, etc, it will not be able to send gcode commands at all, so filament sensors will not work.
 
