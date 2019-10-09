@@ -14,12 +14,12 @@ http://<host>/plugin/enclosure/inputs?apikey=<APIKEY>
 
 Response:
 
-[
-    {
-        "index_id": 1,
-        "label": "Input 1"
-    }
-]
+`[`
+    `{`
+        `"index_id": 1,`
+        `"label": "Input 1"`
+    `}`
+`]`
 
 
 
