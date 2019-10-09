@@ -14,13 +14,14 @@ http://<host>/plugin/enclosure/inputs?apikey=<APIKEY>
 
 Response:
 
-`[`
-    `{`
-        `"index_id": 1,`
-        `"label": "Input 1"`
-    `}`
-`]`
-
+```
+[
+    {
+        "index_id": 1,
+        "label": "Input 1"
+    }
+]
+```
 
 
 ## List a specific input.
@@ -206,5 +207,4 @@ PWM_VALUE should be between 0 and 100
 <pre><code>http://**{URL}**/plugin/enclosure/setNeopixel?red=**{RED_VALUE}**&green=**{GREEN_VALUE}**&blue=**{BLUE_VALUE}**&index_id=**{OUTPUT_ID}**&apikey=**{APIKEY}**</code></pre>
 
 RED_VALUE, GREEN_VALUE and BLUE_VALUE should be a value between 0 and 255
-
 
