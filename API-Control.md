@@ -4,7 +4,9 @@ You need to enable API under octoprint settings, it should be under features for
 
 Copy the api key, I'll reference it by <APIKEY> from now on.
 
-#List all Inputs.
+# API Reference
+
+## List all Inputs.
 
 Method: GET
 
@@ -21,7 +23,7 @@ Response:
 
 
 
-#List a specific input.
+## List a specific input.
 
 Method: GET
 
@@ -52,7 +54,7 @@ Response:
 }
 
 
-#List all outputs
+## List all outputs
 
 Method: GET
 
@@ -66,7 +68,7 @@ http://<host>/plugin/enclosure/outputs?apikey=<APIKEY>
 ]
 
 
-#List a specific output
+## List a specific output
 
 Method: GET
 
@@ -126,7 +128,7 @@ http://<host>/plugin/enclosure/outputs/1?apikey=<APIKEY>
 }
 
 
-#Enable/Disable  Output:
+## Enable/Disable  Output:
 
 http://<host>/plugin/enclosure/outputs/1?apikey=<APIKEY>
 
@@ -138,7 +140,7 @@ example:  { "status": true }
 
 
 
-#Enable/Disable  Output auto-shutdown:
+## Enable/Disable  Output auto-shutdown:
 
 http://<host>/plugin/enclosure/outputs/1/auto-shutdown?apikey=<APIKEY>
 
@@ -150,7 +152,7 @@ example:  { "status": true }
 
 
 
-#Enable/Disable  Output auto-shutdown:
+## Enable/Disable  Output auto-shutdown:
 
 http://<host>/plugin/enclosure/outputs/1/auto-startup?apikey=<APIKEY>
 
@@ -165,7 +167,7 @@ example:  { "status": true }
 
 
 
-The Older, now deprecated API:
+# The Older, now deprecated API:
 
 Copy the api key, I'll reference it by **{APIKEY}** from now on.
 
