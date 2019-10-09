@@ -31,7 +31,7 @@ Method: GET
 http://<host>/plugin/enclosure/inputs/1?apikey=<APIKEY>
 
 Response:
-
+```
 {
     "controlled_io": null,
     "filament_sensor_timeout": 120,
@@ -53,7 +53,7 @@ Response:
     "use_fahrenheit": false,
     "gpio_pin": "4"
 }
-
+```
 
 ## List all outputs
 
@@ -61,13 +61,15 @@ Method: GET
 
 http://<host>/plugin/enclosure/outputs?apikey=<APIKEY>
 
+Response:
+```
 [
     {
         "index_id": 1,
         "label": "Ouput 1"
     }
 ]
-
+```
 
 ## List a specific output
 
@@ -75,6 +77,8 @@ Method: GET
 
 http://<host>/plugin/enclosure/outputs/1?apikey=<APIKEY>
 
+Response: 
+```
 {
     "linked_temp_sensor": "",
     "ledstrip_gpio_dat": "",
@@ -127,7 +131,7 @@ http://<host>/plugin/enclosure/outputs/1?apikey=<APIKEY>
     "index_id": 1,
     "new_neopixel_color": ""
 }
-
+```
 
 ## Enable/Disable  Output:
 
@@ -137,8 +141,10 @@ Method: PATCH
 Content-Type: application/json
 Body:  { "status": boolean }
 
-example:  { "status": true }
-
+example:  
+```
+{ "status": true }
+```
 
 
 ## Enable/Disable  Output auto-shutdown:
@@ -149,8 +155,10 @@ Method: PATCH
 Content-Type: application/json
 Body:  { "status": boolean }
 
-example:  { "status": true }
-
+example:  
+```
+{ "status": true }
+```
 
 
 ## Enable/Disable  Output auto-shutdown:
@@ -161,8 +169,10 @@ Method: PATCH
 Content-Type: application/json
 Body:  { "status": boolean }
 
-example:  { "status": true }
-
+example:  
+```
+{ "status": true }
+```
 
 
 
@@ -207,4 +217,3 @@ PWM_VALUE should be between 0 and 100
 <pre><code>http://**{URL}**/plugin/enclosure/setNeopixel?red=**{RED_VALUE}**&green=**{GREEN_VALUE}**&blue=**{BLUE_VALUE}**&index_id=**{OUTPUT_ID}**&apikey=**{APIKEY}**</code></pre>
 
 RED_VALUE, GREEN_VALUE and BLUE_VALUE should be a value between 0 and 255
-
