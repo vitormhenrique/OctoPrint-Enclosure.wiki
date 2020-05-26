@@ -98,4 +98,6 @@ If you tried everything next step is looking on the [issues](https://github.com/
 
 ## Open a new issue
 
-After you exhausted all the possibilities and it is still experiencing problems open a new issue, with a clear title, explain what is happening, attach print screens of you setting and attach your octoprint log. If you create issues without the log I'll simply close it without even looking.
+After you exhausted all the possibilities and it is still experiencing problems open a new issue, with a clear title, explain what is happening, **attach print screens** of you setting and **attach your octoprint log**. If you create issues without the log I'll simply close it without even looking.
+
+**I can't stress enough! ATTACH SCREENSHOTS AND LOG! 99% of the issues are related with configuration.**
