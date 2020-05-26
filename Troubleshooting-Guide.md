@@ -1,4 +1,4 @@
-** If you are having problems with the plugin follow the steps before opening an issue or contacting me: **
+**If you are having problems with the plugin follow the steps before opening an issue or contacting me:**
 
 ## Restart the settings
 
