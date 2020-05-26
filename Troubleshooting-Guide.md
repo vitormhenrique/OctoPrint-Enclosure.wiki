@@ -1,10 +1,10 @@
-If you are having problems with the plugin follow the steps before opening an issue or contacting me:
+# If you are having problems with the plugin follow the steps before opening an issue or contacting me:
 
-**1. Restart the settings**
+## Restart the settings
 
 First thing, double check the pins that you configured on the settings page, double check if the pins should be active low or high, and double check if the pin numbers match the settings. By default the plugin uses BCM pin numbers. If everything looks right remove all octoprint-enclosure settings, save it, restart the server, and see if it start working, next step is to check the octoprint log, look for exceptions or any other issue.
 
-**2. Check input / output outside enclosure plugin**
+## Check input / output outside enclosure plugin
 
 You need to make sure that the problem is isolated to the plugin, so whatever you have configured inside of the plugin needs to be tested with simple python scripts. 
 For example, if you have simple outputs configured, create the following script, make sure to change the pin number to the correct pin that you want to test.
@@ -74,7 +74,7 @@ Save the script as input_btn_test.py and execute it with `sudo python input_btn_
 
 For temperature sensors and neopixel follow guides on adafruit or other tutorials. Get them working outside the enclosure plugin **BEFORE** asking for help.
 
-**3. Few documented problems with fixes**
+## 3. Few documented problems with fixes
 
 * Problems with neopixel after upgrade:
 https://github.com/vitormhenrique/OctoPrint-Enclosure/issues/98
@@ -96,6 +96,6 @@ Plugin only work on raspberry pi.
 
 If you tried everything next step is looking on the [issues](https://github.com/vitormhenrique/OctoPrint-Enclosure/issues) page, check if anyone had a similar issue.
 
-**4. Open a new issue**
+## Open a new issue
 
 After you exhausted all the possibilities and it is still experiencing problems open a new issue, with a clear title, explain what is happening, attach print screens of you setting and attach your octoprint log. If you create issues without the log I'll simply close it without even looking.
